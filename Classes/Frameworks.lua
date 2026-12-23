@@ -371,3 +371,8 @@ function AddFramework:init()
 
     AddFramework.super.init(self)
 end
+
+
+ModWorkshopFramework = ModWorkshopFramework or BeardLib:Class(FrameworkBase)
+ModWorkshopFramework.type_name = "modworkshop"
+ModWorkshopFramework._directory = Path:Combine(os.getenv("LOCALAPPDATA"), "PAYDAY 2/modworkshop_mods")
